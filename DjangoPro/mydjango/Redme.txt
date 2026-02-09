@@ -1,0 +1,9 @@
+
+developed by  lidetu gebeye 02-07-18
+the first python django framework 
+
+
+username    - admin
+email        -example@gmail.com
+password     -Test1234!
+
